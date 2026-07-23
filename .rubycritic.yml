@@ -1,0 +1,11 @@
+---
+mode: :default
+# 75 is the score floor for 0.12.0 (current self-analysis score ≈ 78). Lifting it
+# toward 85 is tracked as tech debt — the largest contributors to the gap are
+# SmellFilter's per-analyser branches and MessageBuilder's filter_map chains.
+# See the "Known limitations" section in CHANGELOG.md.
+minimum_score: 75
+paths:
+  - lib
+format: console
+no_browser: true
